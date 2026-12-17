@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Nico Fransco, Fullstack Web Developer" src="./assets/header-dark.svg" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg"><img alt="Nico Fransco, Fullstack Web Developer" src="./assets/header-dark.svg" width="100%"></picture>
 
 <p>
   <a href="https://flickstudio.tech">Website</a>&nbsp;&nbsp;·&nbsp;&nbsp;
@@ -13,59 +9,30 @@
 
 <br>
 
-### About
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/section-about-light.svg"><img alt="01 About" src="./assets/section-about-dark.svg" width="100%"></picture>
 
 I'm a fullstack developer from Batam, Indonesia. I build production ERP, HRIS and business web apps with Laravel, Inertia, React and PostgreSQL, and I take them from the first requirements doc all the way to the server they run on.
 
-Right now I'm a Fullstack Developer at **PT Triplus Hitech**, founder of **[Flick Studio](https://flickstudio.tech)**, and CTO at **Looply**. I'm also finishing a Bachelor's in Information Systems at Universitas Internasional Batam.
+Right now I'm a Fullstack Developer at **PT Triplus Hitech**, founder of **[Flick Studio](https://flickstudio.tech)**, and CTO at **Looply**. I'm also finishing a Bachelor's in Information Systems at Universitas Internasional Batam, with research on Federated Learning and adaptive differential privacy for privacy-preserving health prediction.
 
 <br>
 
-### Selected work
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/section-work-light.svg"><img alt="02 Selected work" src="./assets/section-work-dark.svg" width="100%"></picture>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>E-COMMERCE</sub><br>
-      <b>CFJ</b><br><br>
-      Classic football jersey store with a 1,700+ item catalogue, region and currency switching, and national, international and crypto payments.<br><br>
-      <a href="https://cfjersey.com">cfjersey.com ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <sub>SAAS</sub><br>
-      <b>mampir</b><br><br>
-      Digital guestbook for events in Batam, with QR invitations, table seating maps, guest check-in and a shared photo collection.<br><br>
-      <a href="https://fs-mampir.vercel.app">fs-mampir.vercel.app ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>ENTERPRISE · HRIS</sub><br>
-      <b>MMS People</b><br><br>
-      Multi-module HRIS for a maritime shipping company, with role-based access, payroll and payslips sent by WhatsApp and email.<br><br>
-      <a href="https://hris-viktor.vercel.app">hris-viktor.vercel.app ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <sub>CORPORATE SITE</sub><br>
-      <b>MTS Offshore</b><br><br>
-      Website for an offshore construction and marine terminal services group, built and maintained under a 12-month agreement.<br><br>
-      <a href="https://mtsoffshore.com">mtsoffshore.com ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>PLATFORM</sub><br>
-      <b>SukaGame</b><br><br>
-      Automated 24/7 top-up store for 30+ mobile and PC games, connected to a supplier API, with order tracking and live chat.
-    </td>
-    <td width="50%" valign="top">
-      <sub>EDUCATION · 3D</sub><br>
-      <b>Respira 3D</b><br><br>
-      Interactive 3D lung anatomy learning module in Indonesian and English.<br><br>
-      <a href="https://fs-lungslearning.vercel.app">fs-lungslearning.vercel.app ↗</a>
-    </td>
-  </tr>
-</table>
+<p>
+<a href="https://cfjersey.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cfj-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-cfj-light.svg"><img alt="CFJ, classic football jersey store" src="./assets/card-cfj-dark.svg" width="49%"></picture></a>&nbsp;
+<a href="https://fs-mampir.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mampir-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-mampir-light.svg"><img alt="mampir, digital guestbook SaaS" src="./assets/card-mampir-dark.svg" width="49%"></picture></a>
+</p>
+
+<p>
+<a href="https://hris-viktor.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mms-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-mms-light.svg"><img alt="MMS People, enterprise HRIS" src="./assets/card-mms-dark.svg" width="49%"></picture></a>&nbsp;
+<a href="https://mtsoffshore.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mts-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-mts-light.svg"><img alt="MTS Offshore, corporate website" src="./assets/card-mts-dark.svg" width="49%"></picture></a>
+</p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sukagame-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-sukagame-light.svg"><img alt="SukaGame, game top-up platform" src="./assets/card-sukagame-dark.svg" width="49%"></picture>&nbsp;
+<a href="https://fs-lungslearning.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-respira-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-respira-light.svg"><img alt="Respira 3D, lung anatomy learning" src="./assets/card-respira-dark.svg" width="49%"></picture></a>
+</p>
 
 <details>
 <summary>More projects</summary>
@@ -84,7 +51,7 @@ Right now I'm a Fullstack Developer at **PT Triplus Hitech**, founder of **[Flic
 
 <br>
 
-### Experience
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/section-experience-light.svg"><img alt="03 Experience" src="./assets/section-experience-dark.svg" width="100%"></picture>
 
 **Fullstack Developer** · PT Triplus Hitech &nbsp;<sub>JUN 2026 – NOW</sub><br>
 Building the company ERP as a modular monolith (MRP, Sales, Purchasing, Warehouse, Tooling, Accounting) planned for around 2,000 users. Live machine data over Modbus, real-time monitoring for ~300 PCs with Laravel Reverb and a C#/.NET agent, and Playwright QA.
@@ -100,29 +67,12 @@ Hardware, AV and IT infrastructure for staff, classrooms and major institutional
 
 <br>
 
-### Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-light.svg"><img alt="04 Stack" src="./assets/section-stack-dark.svg" width="100%"></picture>
 
-<table>
-  <tr><td><sub>BACKEND</sub></td><td>PHP · Laravel · Python · Django · FastAPI · C# (.NET)</td></tr>
-  <tr><td><sub>FRONTEND</sub></td><td>TypeScript · React · Inertia.js · Next.js</td></tr>
-  <tr><td><sub>DATA</sub></td><td>PostgreSQL · MySQL</td></tr>
-  <tr><td><sub>REAL-TIME</sub></td><td>Laravel Reverb · REST APIs · Modbus · WhatsApp and email notifications</td></tr>
-  <tr><td><sub>OPS & QA</sub></td><td>Linux VPS · Nginx · Cloudflare · Git · Playwright</td></tr>
-  <tr><td><sub>DESIGN</sub></td><td>Figma · Photoshop · Premiere Pro · After Effects</td></tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img alt="Stack: PHP, Laravel, Inertia.js, React, TypeScript, Next.js, PostgreSQL, MySQL, Python, Django, FastAPI, C#, Laravel Reverb, Modbus, Playwright, Linux VPS, Nginx, Cloudflare, Figma" src="./assets/stack-dark.svg" width="100%"></picture>
 
 <br>
 
-### Research
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vlensco/Vlensco/output/github-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vlensco/Vlensco/output/github-snake.svg"><img alt="Contribution graph" src="https://raw.githubusercontent.com/Vlensco/Vlensco/output/github-snake-dark.svg" width="100%"></picture>
 
-Federated Learning with adaptive differential privacy, for privacy-preserving health prediction.
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vlensco/Vlensco/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vlensco/Vlensco/output/github-snake.svg">
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Vlensco/Vlensco/output/github-snake-dark.svg" width="100%">
-</picture>
-
-<p align="right"><sub>Open to fullstack roles and freelance projects · <a href="mailto:nicofransco@gmail.com">say hello</a></sub></p>
+<a href="mailto:nicofransco@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg"><img alt="Open to fullstack roles and freelance projects. Say hello." src="./assets/footer-dark.svg" width="100%"></picture></a>

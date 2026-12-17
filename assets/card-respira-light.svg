@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="280" viewBox="0 0 580 280" role="img" aria-label="Respira 3D: Interactive 3D lung anatomy learning module in Indonesian and English.">
+<style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.card { animation: rise .8s cubic-bezier(.2,.7,.2,1) 0.25s both; }
+@keyframes rise { from { opacity:0; transform: translateY(18px); } to { opacity:1; transform:none; } }
+.bar { transform-origin: 32px 0; animation: grow 1s ease-out 0.75s both; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+</style>
+<defs>
+  <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#0098D4" stop-opacity="0"/><stop offset="0.5" stop-color="#0098D4" stop-opacity="0.10"/><stop offset="1" stop-color="#0098D4" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect x="6" y="6" width="568" height="268" rx="14"/></clipPath>
+</defs>
+<g class="card">
+  <rect x="6" y="6" width="568" height="268" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <g clip-path="url(#c)"><rect y="6" width="160" height="268" fill="url(#shine)" x="-200">
+    <animate attributeName="x" values="-200;760" dur="5s" begin="1.45s" repeatCount="indefinite"/>
+  </rect></g>
+  <rect x="32" y="34" width="40" height="3" rx="1.5" fill="#0098D4" class="bar"/>
+  <text x="32" y="64" class="mono" font-size="13" letter-spacing="2" fill="#656D76">EDUCATION · 3D</text>
+  <text x="32" y="100" class="sans" font-size="28" font-weight="700" fill="#1F2328">Respira 3D</text>
+  <text x="32" y="132" class="sans" font-size="16" fill="#656D76">Interactive 3D lung anatomy learning module in</text><text x="32" y="156" class="sans" font-size="16" fill="#656D76">Indonesian and English.</text>
+  <text x="32" y="246" class="mono" font-size="14" fill="#0098D4">fs-lungslearning.vercel.app  ↗</text>
+</g>
+</svg>

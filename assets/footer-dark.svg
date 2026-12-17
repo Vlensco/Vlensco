@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Open to fullstack roles and freelance projects">
+<style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.f { animation: up .8s ease-out .2s both; } @keyframes up { from { opacity:0; transform: translateY(8px); } to { opacity:1; transform:none; } }</style>
+<g class="f">
+  <circle cx="12" cy="44" r="6" fill="#3FB950"/>
+  <circle cx="12" cy="44" r="6" fill="none" stroke="#3FB950" stroke-width="2">
+    <animate attributeName="r" values="6;16" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="51" class="sans" font-size="22" fill="#E6EDF3">Open to fullstack roles and freelance projects.</text>
+  <text x="1196" y="51" class="mono" font-size="14" letter-spacing="2" fill="#8B949E" text-anchor="end">© NICO FRANSCO</text>
+</g>
+</svg>
